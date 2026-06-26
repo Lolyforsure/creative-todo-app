@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق مهامي الإبداعي المتكامل</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="direction: rtl;">
+
+    <div class="app-container">
+        
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>لوحة التحكم ⚙️</h3>
+                <input type="text" id="searchInput" placeholder="ابحث عن مهمة...">
+            </div>
+            <ul class="sidebar-menu">
+                <li class="menu-item active" data-target="tasks-section">📋 المهام الحالية</li>
+                <li class="menu-item" data-target="archive-section">📦 الأرشيف (المكتملة)</li>
+                <li class="menu-item" data-target="trash-section">🗑️ المحذوفات</li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            
+            <div class="interactive-card" id="interactiveCard">
+                <div id="step1" class="step active">
+                    <h2>مهمة النهاردة 🎯</h2>
+                    <div class="input-group">
+                        <input type="text" id="taskInput" placeholder="اكتبي مهمتك الإبداعية هنا...">
+                        <button id="addBtn">إضافة</button>
+                    </div>
+                </div>
+                <div id="step2" class="step">
+                    <h2>متأكد إنك هتعملها؟ 🤔</h2>
+                    <div class="btn-group">
+                        <button class="confirm-btn">أيوة</button>
+                        <button class="confirm-btn">أيوة برضه</button>
+                    </div>
+                </div>
+                <div id="step3" class="step">
+                    <h2 class="success-text">طبعاً هتعملها! 💪✨</h2>
+                </div>
+            </div>
+
+            <div class="sections-wrapper">
+                
+                <section id="tasks-section" class="app-section active-section">
+                    <h3>المهام الحالية</h3>
+                    <ul id="taskList"></ul>
+                </section>
+
+                <section id="archive-section" class="app-section">
+                    <h3>الأرشيف (المهام المكتملة) 🌟</h3>
+                    <ul id="archiveList"></ul>
+                </section>
+
+                <section id="trash-section" class="app-section">
+                    <h3>سلة المحذوفات 🗑️</h3>
+                    <button id="clearTrashBtn" class="clear-btn">مسح السلة نهائياً</button>
+                    <ul id="trashList"></ul>
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
